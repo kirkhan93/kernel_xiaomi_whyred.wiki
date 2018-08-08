@@ -1,6 +1,6 @@
-
-***
 Welcome to the Kirks  wiki!
+***
+
 Changelogs:-
 V1.8
 ***
@@ -17,6 +17,8 @@ Misc Changes
 Note:-If u observe frequency not sticking on boot , delete init.qcom.post_boot.sh from vendor/bin
 Restore stockboot.img before flashing to avoid conflicts
 
+
+***
 
 V1.7
 Fixed Frequncy stuck issue for few.
