@@ -1,9 +1,7 @@
-Welcome to the Kirks  wiki!
-***
+Welcome to the Kirks Changelogs!
 
-Changelogs:-
-V1.8
-***
+Changelogs:-V1.8
+
 Enabled Simple Gpu Algorithm
 Fixed High Frame Rate option missing in PUBG:P
 Enabled UKSM
